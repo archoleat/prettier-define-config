@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.7](https://github.com/archoleat/prettier-define-config/compare/v1.2.6...v1.2.7) (2026-12-01)
+
+### Documentation
+
+* explain Node regression test entry points ([77824d3](https://github.com/archoleat/prettier-define-config/commit/77824d3f756e78158f931aeb708a60a5efbb6b68))
+
 ## [1.2.6](https://github.com/archoleat/prettier-define-config/compare/v1.2.5...v1.2.6) (2026-11-09)
 
 ### Bug Fixes
