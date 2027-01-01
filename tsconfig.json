@@ -1,17 +1,13 @@
 {
   "compilerOptions": {
     "skipLibCheck": true,
-    "declaration": true,
-    "emitDeclarationOnly": true,
-    "outDir": "",
+    "noEmit": true,
     "lib": ["ESNext"],
     "target": "ESNext",
     "allowImportingTsExtensions": true,
-    "rewriteRelativeImportExtensions": true,
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
-    "rootDir": "src",
-    "types": ["prettier"],
+    "types": ["node", "bun"],
     "disableReferencedProjectLoad": true,
     "allowUnreachableCode": false,
     "allowUnusedLabels": false,
@@ -24,6 +20,5 @@
     "noUnusedParameters": true,
     "strict": true
   },
-  "exclude": ["specs"],
-  "include": ["src"]
+  "include": ["src", "specs"]
 }
