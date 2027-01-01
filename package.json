@@ -66,7 +66,7 @@
     "expect-type": "^1.4.0",
     "globals": "^17.7.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.8",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.9.4",
     "remark": "15.0.1",
     "remark-cli": "^12.0.1",
