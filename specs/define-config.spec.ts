@@ -1,6 +1,5 @@
 import { describe, test as spec } from 'bun:test';
 import { expectTypeOf } from 'expect-type';
-
 import type { Config } from 'prettier';
 
 import { defineConfig } from '#src/index.ts';
