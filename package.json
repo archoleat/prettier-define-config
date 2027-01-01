@@ -46,7 +46,7 @@
     "@archoleat/prettier-define-config": "file:",
     "@archoleat/semantic-release-define-config": "^1.3.2",
     "@commitlint/cli": "^21.2.0",
-    "@commitlint/config-conventional": "^21.2.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/types": "^21.2.0",
     "@rollup/plugin-typescript": "^12.3.0",
     "@semantic-release/changelog": "^6.0.3",
